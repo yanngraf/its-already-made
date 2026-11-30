@@ -1,6 +1,6 @@
 {
   "note": "Estimation, pas une mesure : (tokens entrée + tokens sortie) / 1000 × coefficient Wh.",
-  "total_wh": 28.141,
+  "total_wh": 30.385,
   "jours": [
     {
       "date": "2026-11-18",
@@ -112,6 +112,14 @@
       "tokens_entree": 3447,
       "tokens_sortie": 3701,
       "wh": 2.144
+    },
+    {
+      "date": "2026-11-30",
+      "jour": 13,
+      "modele": "claude-haiku-5-5",
+      "tokens_entree": 3584,
+      "tokens_sortie": 3896,
+      "wh": 2.244
     }
   ]
 }
